@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ava — AI Procurement Consultant</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎙️ Ava — AI Procurement Consultant</h1>
+      <div class="controls">
+        <button id="mic-btn" class="control-btn" disabled>
+          🎤 <span id="mic-status">Mic is On</span>
+        </button>
+        <button id="connect-btn" class="connect-btn">Connect</button>
+      </div>
+    </div>
+
+    <div class="conversation-panel">
+      <h3>Conversation</h3>
+      <div id="conversation-log"></div>
+    </div>
+
+    <div class="events-panel">
+      <h3>Connection log</h3>
+      <div id="events-log"></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/app.js"></script>
+</body>
+
+</html>

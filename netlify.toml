@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Required environment variables (set in Netlify dashboard -> Site settings ->
+# Environment variables), NOT here:
+#   GOOGLE_API_KEY        (server-side only, used by netlify/functions/token.js)
+#   VITE_SUPABASE_URL     (public, safe to expose -- baked into the browser build)
+#   VITE_SUPABASE_ANON_KEY (public, safe to expose -- protected by RLS insert-only policies)
